@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  background: #05060e;
+  overflow: hidden;
+}
+
+.nav-bar {
+  display: flex;
+  gap: 12px;
+  padding: 16px 24px;
+  background: #0d0d1a;
+  border-bottom: 1px solid #1e1e3a;
+  flex-wrap: wrap;
+}
+
+.nav-button {
+  padding: 8px 16px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  background: transparent;
+  border: 1px solid #1e1e3a;
+  color: #6060a0;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: uppercase;
+}
+
+.nav-button:hover {
+  border-color: #5050ff;
+  color: #a0a0ff;
+}
+
+.nav-button.active {
+  background: #1a1a3a;
+  border-color: #5050ff;
+  color: #a0a0ff;
+}
+
+.content-container {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  width: 100%;
+}
+
+.content-container > div {
+  width: 100%;
+  height: 100%;
+}
